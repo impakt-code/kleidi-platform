@@ -41,7 +41,7 @@ At your domain registrar, add an `A` record for the app's address, for example `
 
 ### 3. Fill in GitHub
 
-Do this at https://github.com/matthill8286/kleidi-platform/settings/environments, in the `staging` environment.
+Do this at https://github.com/impakt-code/kleidi-platform/settings/environments, in the `staging` environment.
 
 These secrets are already set: `DB_ADMIN_PASSWORD`, `DB_APP_PASSWORD`, `AUTH_SECRET`, `SERVER_SSH_KEY`, `STORAGE_ACCESS_KEY` and `STORAGE_SECRET_KEY`. Still to add:
 
